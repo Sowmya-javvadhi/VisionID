@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# Generated Outputs
+outputs/
+
+# IDE Files
+.vscode/
+.idea/
+
+# Temporary Files
+*.tmp
