@@ -6,7 +6,7 @@ VisionID is an OCR-based document intelligence application that extracts importa
 
 ---
 
-## 🚀 Features
+##  Features
 
 - Aadhaar image upload
 - Image quality validation
@@ -19,7 +19,7 @@ VisionID is an OCR-based document intelligence application that extracts importa
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - Python
 - Streamlit
@@ -30,7 +30,7 @@ VisionID is an OCR-based document intelligence application that extracts importa
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 VisionID/
 
 │
@@ -56,7 +56,7 @@ VisionID/
 └── README.md
 ---
 
-# 🏗️ System Architecture
+## System Architecture
           User Uploads Image
                   |
                   ↓
@@ -78,7 +78,7 @@ VisionID/
           Structured JSON Output
 ---
 
-# ⚙️ Installation
+#  Installation
 
 Clone the repository:
 
